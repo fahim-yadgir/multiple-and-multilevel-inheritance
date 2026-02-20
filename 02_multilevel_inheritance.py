@@ -1,22 +1,24 @@
-class Employee:
-    company = "ITC"
-    def EmpShow(self):
-        print(f"the company name is {self.company}")
+class railinfo:
+    TrainNo = 85520
+    Types = "Super fast"
+    def railshow(self):
+        print(f"The train no {self.TrainNo} and the type of this train is {self.Types}")
 
-class Coder(Employee):
-    language = "Python"
-    def LangShow(self):
-        print(f"The emplyee known languag is {self.language} and company is {self.company}")
+class ways(railinfo):
+     ways = "Pune to solapur"
+     def waysz(self):
+        print(f"the train no {self.TrainNo} is going {self.ways} ") 
 
-class Info(Coder):
+class status(ways):
     name = "Fahim"
-    def inofshow(self):
-        print(f"The employee name is {self.name} and company is {self.company} and language know is {self.language} ")
+    def statuss(self):
+        print(f"The passenger name {self.name} is booked train {self.ways} and passenger name is {self.name}")
 
-E = Employee()
-C = Coder()
-I = Info()
 
-E.EmpShow()
-C.LangShow()
-I.inofshow()
+r = railinfo()
+w = ways()
+s = status()
+
+r.railshow()
+w.waysz()
+s.statuss()

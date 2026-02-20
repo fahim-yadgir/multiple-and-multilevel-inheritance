@@ -1,22 +1,24 @@
-class Company:
-    company = "BMW"
+class company:
+    company="ITC"
     def comshow(self):
         print(f"The company name is {self.company}")
 
-class Type:
-    types = "4WHEELER"
-    def typeshow(self):
-        print(f"The type is {self.types}")
+class language:
+    languages="Python"
+    def lanshow(self):
+        print(f"The employee langauge used are {self.languages}")
 
-class info(Company,Type):
-    name = "Saihan"
-    def inofshow(self):
-        print(f"Tne future owner of {self.company} type is {self.types} and the owner name is {self.name}")
+class info(company,language):
+    name = "fahim"
+    def showinfo(self):
+        print(f"The company name {self.company} is used language is {self.languages} and {self.name} is working in this company")
 
-c = Company()
-t = Type()
+
+c = company()
+l = language()
 i = info()
 
-c.comshow()
-t.typeshow()
-i.inofshow()
+
+i.comshow()
+i.lanshow()
+i.showinfo()
